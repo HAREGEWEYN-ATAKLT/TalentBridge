@@ -1,0 +1,30 @@
+name: Feature Request
+description: Propose a new feature or user-facing capability for TalentBridge
+title: 'feat: '
+labels: ['enhancement']
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or User Need
+      description: What problem does this feature solve for students, employers, or admins?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the expected behavior and acceptance criteria.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Backend API
+        - Web Frontend
+        - Database / Contracts
+        - Documentation
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: Technical Task
+description: Track engineering, infrastructure, refactoring, or testing work
+title: 'chore: '
+labels: ['engineering']
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal & Context
+      description: What technical task needs to be completed and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria
+      description: List verifiable conditions for considering this task done.
+      value: |
+        - [ ] Implementation complete
+        - [ ] Tests added/updated
+        - [ ] Lint, typecheck, test, and build pass
+    validations:
+      required: true

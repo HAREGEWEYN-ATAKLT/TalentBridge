@@ -1,0 +1,16 @@
+# Replace the placeholder handles below with actual GitHub @usernames before
+# enabling "Require review from Code Owners" in GitHub branch protection.
+#
+# Ownership mapping:
+# - Member 1: CEO / Product & Planning
+# - Member 2: Tech Lead / Backend & Architecture
+# - Member 3: Design/UX & Web Frontend
+
+* @MEMBER_2_GITHUB_USERNAME
+/apps/api/ @MEMBER_2_GITHUB_USERNAME
+/apps/web/ @MEMBER_3_GITHUB_USERNAME
+/docs/architecture/ @MEMBER_2_GITHUB_USERNAME
+/docs/engineering/ @MEMBER_2_GITHUB_USERNAME
+/README.md @MEMBER_1_GITHUB_USERNAME @MEMBER_2_GITHUB_USERNAME
+/CONTRIBUTING.md @MEMBER_2_GITHUB_USERNAME
+/.github/ @MEMBER_2_GITHUB_USERNAME
