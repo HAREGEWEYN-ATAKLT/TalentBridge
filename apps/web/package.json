@@ -1,0 +1,7 @@
+{
+  "name": "@talentbridge/web",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TalentBridge web frontend (scaffolded in Milestone 1; features deferred to web implementation).",
+  "scripts": {}
+}

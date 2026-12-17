@@ -1,0 +1,33 @@
+{
+  "name": "talentbridge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "TalentBridge monorepo — employer-paid talent marketplace connecting tech companies with students and junior developers.",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=22.0.0 <23.0.0",
+    "npm": ">=10.0.0"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace=@talentbridge/api",
+    "dev:api": "npm run dev --workspace=@talentbridge/api",
+    "build": "npm run build --workspace=@talentbridge/api",
+    "typecheck": "npm run typecheck --workspace=@talentbridge/api",
+    "test": "npm run test --workspace=@talentbridge/api",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^22.13.0",
+    "eslint": "^9.20.0",
+    "eslint-config-prettier": "^10.0.1",
+    "prettier": "^3.5.1",
+    "typescript": "^5.7.3",
+    "typescript-eslint": "^8.24.0"
+  }
+}
